@@ -1,0 +1,261 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ocean Conservation</title>
+    <link rel="icon" href="img/fourth.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <!-- Loader -->
+    <!--<div id="loader">
+        <div class="dot-pulse"></div>
+        <i class="fa-solid fa-water loader-icon"></i>
+    </div>-->
+    <!-- Header -->
+<header>
+    <div class="header-left">
+        <i class="fa-solid fa-water"></i>
+        <span>OceanConserve</span>
+    </div>
+    <nav class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">Explore</a>
+        <a href="#">Marine Life</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+        <button class="join-btn">Join Now</button>
+    </nav>
+    <div class="hamburger"><i class="fa fa-bars"></i></div>
+</header>
+
+<!-- Side Nav for Mobile -->
+<div class="side-nav">
+    <a href="#">Home</a>
+    <a href="#">Explore</a>
+    <a href="#">Marine Life</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+    <button class="join-btn">Join Now</button>
+</div>
+
+<!-- Hero Section -->
+<section class="hero">
+    <h1>Protect Our Oceans</h1>
+    <p>Together, we can make a difference for marine life and our planet.</p>
+    <div class="hero-buttons">
+        <button class="explore-btn">Explore More</button>
+        <button class="watch-video-btn">
+            <i class="fa fa-play"></i> Watch Video
+        </button>
+    </div>
+</section>
+
+<!-- Video Modal -->
+<div class="video-modal" id="videoModal">
+    <div class="modal-content">
+        <span class="close-btn">&times;</span>
+        <iframe id="videoFrame" src="vid/Clip (1).mp4" frameborder="0" allowfullscreen></iframe>
+    </div>
+</div>
+
+<!-- Second Section -->
+<section class="stats">
+    <div class="stat-box">
+        <h2>70%</h2>
+        <p>Earth's Surface</p>
+        <i class="fa-solid fa-earth"></i>
+    </div>
+    <div class="stat-box">
+        <h2>3 Million</h2>
+        <p>Marine Species</p>
+        <i class="fa-solid fa-fish"></i>
+    </div>
+    <div class="stat-box">
+        <h2>5 Oceans</h2>
+        <p>Across the Globe</p>
+        <i class="fa-solid fa-water"></i>
+    </div>
+    <div class="stat-box">
+        <h2>36,000 ft</h2>
+        <p>Deepest Point</p>
+        <i class="fa-solid fa-ruler"></i>
+    </div>
+</section>
+
+<!-- Explore Section -->
+<section class="explore">
+    <h2>Explore Our Oceans</h2>
+    <p>Dive into the beauty and mystery beneath the waves.</p>
+    <div class="explore-grid">
+        <div class="explore-box">
+            <h3>Coral Reefs</h3>
+            <p>Vital habitats for countless species.</p>
+            <button>Learn More</button>
+        </div>
+        <div class="explore-box">
+            <h3>Deep Sea</h3>
+            <p>Uncover the depths of the unknown.</p>
+            <button>Learn More</button>
+        </div>
+        <div class="explore-box">
+            <h3>Sharks</h3>
+            <p>Nature's underwater Apex Predators.</p>
+            <button>Learn More</button>
+        </div>
+        <div class="explore-box">
+            <h3>Open Ocean</h3>
+            <p>The vast blue wilderness.</p>
+            <button>Learn More</button>
+        </div>
+    </div>
+</section>
+
+<!-- Marine Life Section -->
+<section class="marine-life">
+    <h2>Marine Life Diversity</h2>
+    <p>Our oceans are home to incredible biodiversity.</p>
+    <div class="marine-grid">
+        <div class="marine-box">
+            <div class="overlay">
+                <h3>Whales</h3>
+                <p>Guardians of the deep sea.</p>
+                <button>Discover</button>
+            </div>
+        </div>
+        <div class="marine-box">
+            <div class="overlay">
+                <h3>Corals</h3>
+                <p>Fragile yet vital ecosystems.</p>
+                <button>Discover</button>
+            </div>
+        </div>
+        <div class="marine-box">
+            <div class="overlay">
+                <h3>Sea Turtles</h3>
+                <p>Ancient navigators of the ocean.</p>
+                <button>Discover</button>
+            </div>
+        </div>
+    </div>
+    <button class="guide-btn"><i class="fa fa-book"></i> Read Our Guide</button>
+</section>
+
+<!-- About Section -->
+<section class="about">
+    <div class="about-img"></div>
+    <div class="about-content">
+        <h2>Ocean Conservation</h2>
+        <p>Working together to protect marine ecosystems.</p>
+        <ul>
+            <li><div class="icon-circle"><i class="fa fa-recycle"></i></div><div><h4>Reduce Plastic Waste</h4><p>Limit pollution in our oceans.</p></div></li>
+            <li><div class="icon-circle"><i class="fa fa-fish"></i></div><div><h4>Sustainable Seafood</h4><p>Support responsible fishing.</p></div></li>
+            <li><div class="icon-circle"><i class="fa fa-leaf"></i></div><div><h4>Climate Action</h4><p>Address global warming impacts.</p></div></li>
+        </ul>
+        <button class="get-involved"><i class="fa fa-hands-helping"></i> Get Involved</button>
+    </div>
+</section>
+
+<!-- Newsletter Section -->
+<section class="newsletter">
+    <div class="rhombus"></div>
+    <h2>Stay Informed</h2>
+    <p>Subscribe to receive updates on ocean conservation efforts.</p>
+    <div class="newsletter-buttons">
+        <button>Learn More</button>
+        <button>Subscribe</button>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section class="contact">
+    <h2>Get in Touch</h2>
+    <p>We're here to connect and collaborate.</p>
+    <div class="contact-grid">
+        <div class="contact-form">
+            <input type="text" placeholder="Name">
+            <input type="email" placeholder="Email">
+            <textarea placeholder="Message"></textarea>
+            <button>Send Message</button>
+        </div>
+        <div class="contact-info">
+            <h3>Contact</h3> <br> 
+            <ul>
+                <li><i class="fa fa-map-marker-alt"></i> <div><h4>Address</h4><p>123 Ocean Ave, Blue City</p></div></li>
+                <li><i class="fa fa-phone"></i> <div><h4>Phone</h4><p>+123 456 7890</p></div></li>
+                <li><i class="fa fa-envelope"></i> <div><h4>Email</h4><p>info@oceanconserve.com</p></div></li>
+            </ul><br>
+            <p>Follow Us</p> 
+            <div class="social-icons">
+                <i class="fab fa-facebook"></i>
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-instagram"></i>
+                <i class="fab fa-youtube"></i>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Info Box Section -->
+<section class="info-box">
+    <h2>Join Our Mission</h2>
+    <p>Be part of the change for healthier oceans.</p>
+    <div class="subscribe-area">
+        <input type="email" placeholder="Enter your email">
+        <button>Subscribe</button>
+    </div>
+    <p class="subscribe-text">Stay connected with updates and news.</p>
+
+    <div class="info-grid">
+        <div class="info-col">
+            <i class="fa fa-water"></i> <span>OceanConserve</span>
+            <p>Committed to marine protection worldwide.</p>
+        </div>
+        <div class="info-col">
+            <h4>Quick Links</h4>
+            <ul>
+                <li>Home</li>
+                <li>Explore</li>
+                <li>About</li>
+                <li>Contact</li>
+            </ul>
+        </div>
+        <div class="info-col">
+            <h4>Resources</h4>
+            <ul>
+                <li>Guides</li>
+                <li>Articles</li>
+                <li>Events</li>
+                <li>Support</li>
+            </ul>
+        </div>
+        <div class="info-col">
+            <h4>Get Involved</h4>
+            <ul>
+                <li>Volunteer</li>
+                <li>Donate</li>
+                <li>Partnerships</li>
+                <li>Campaigns</li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-left">&copy; Grey's Office 2025</div>
+        <div class="footer-right">
+            <i class="fab fa-facebook"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-youtube"></i>
+            <i class="fab fa-linkedin"></i>
+        </div>
+    </footer>
+</section>
+
+<button id="scrollTop"><i class="fa fa-arrow-up"></i></button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
